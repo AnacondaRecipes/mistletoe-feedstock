@@ -10,7 +10,7 @@ source:
   sha256: 1630f906e5e4bbe66fdeb4d29d277e2ea515d642bb18a9b49b136361a9818c9d
 
 build:
-  number: 0
+  number: 1
   entry_points:
     - mistletoe = mistletoe.__main__:main
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
